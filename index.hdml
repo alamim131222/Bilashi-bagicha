@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বিলাসী বাগিচা - Bilashi Bagicha</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f7f9f9; color: #333; }
+  header { background: linear-gradient(135deg, #0b6623, #15803d); color: white; text-align: center; padding: 40px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+  header h1 { margin: 0; font-size: 2.5rem; letter-spacing: 1px; }
+  header p { font-size: 1.2rem; margin-top: 10px; opacity: 0.9; }
+  .badge { display: inline-block; background: #eab308; color: #000; padding: 5px 15px; border-radius: 20px; font-weight: bold; margin-top: 15px; text-transform: uppercase; font-size: 0.9rem; }
+  .container { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+  .section-title { text-align: center; color: #064e3b; margin-bottom: 40px; position: relative; }
+  .section-title::after { content: ''; width: 60px; height: 3px; background: #10b981; display: block; margin: 10px auto 0; border-radius: 2px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+  .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: transform 0.3s ease; }
+  .card:hover { transform: translateY(-5px); }
+  .card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+  .card-content { padding: 20px; }
+  .card h3 { margin: 0 0 10px 0; color: #064e3b; font-size: 1.4rem; }
+  .card p { color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px; }
+  .price-tag { font-weight: bold; color: #059669; font-size: 1.1rem; display: block; margin-bottom: 15px; }
+  .btn-whatsapp { display: flex; align-items: center; justify-content: center; background-color: #25d366; color: white; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: bold; transition: background-color 0.2s ease; gap: 10px; }
+  .btn-whatsapp:hover { background-color: #20ba5a; }
+  .admin-panel { background: #064e3b; color: white; padding: 15px; border-radius: 8px; text-align: center; margin-bottom: 40px; }
+  .admin-panel p { margin: 5px 0; font-size: 1.1rem; }
+  footer { text-align: center; padding: 40px; color: #888; border-top: 1px solid #e5e7eb; margin-top: 60px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>বিলাসী বাগিচা</h1>
+  <p>Bilashi Bagicha - B2B Factory Supply & B2C Store</p>
+  <span class="badge">পাইকারি ও খুচরা বিক্রয় কেন্দ্র</span>
+</header>
+
+<div class="container">
+  
+  <div class="admin-panel">
+    <h2>Management Team</h2>
+    <p><strong>Head Admin:</strong> Owner & General Manager</p>
+    <p><strong>Support Staff:</strong> 5 Dedicated Factory & Sales Representatives</p>
+  </div>
+
+  <h2 class="section-title">আমাদের প্রিমিয়াম প্রোডাক্টসমূহ</h2>
+
+  <div class="grid">
+    <!-- Soap Bases -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608248598751-0a6e0cf1ac10?auto=format&fit=crop&w=600&q=80" alt="Bulk Soap Bases">
+      <div class="card-content">
+        <h3>সাবানের বেস (Soap Base)</h3>
+        <p>গ্লিসারিন ২৪ (Glycerin 24) এবং গোট মিল্ক সোপ বেস। ১০০টিরও বেশি স্ল্যাব একত্রে স্টকে বিদ্যমান, যা পাইকারি ব্যবসার নিশ্চয়তা দেয়।</p>
+        <span class="price-tag">পাইকারি ও খুচরা লভ্য</span>
+        <a href="https://wa.me/8801624208128?text=I%20want%20to%20order%20Soap%20Base" class="btn-whatsapp">WhatsApp এ অর্ডার করুন</a>
+      </div>
+    </div>
+
+    <!-- 5L Cans -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="5 Liter Jerrycans">
+      <div class="card-content">
+        <h3>৫ লিটার জার কালেকশন</h3>
+        <p>হ্যান্ডওয়াশ, ডিশওয়াশ, ফ্লোর ক্লিনার ও লিকুইড বাইক ফোম ওয়াশ। প্রতিটি আইটেমের জন্য আলাদা ও আকর্ষণীয় ৫ লিটারের জার।</p>
+        <span class="price-tag">প্রতিটি ৫ লিটার জার</span>
+        <a href="https://wa.me/8801624208128?text=I%20want%20to%20order%205L%20Cans" class="btn-whatsapp">WhatsApp এ অর্ডার করুন</a>
+      </div>
+    </div>
+
+    <!-- Industrial Drums -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?auto=format&fit=crop&w=600&q=80" alt="Industrial Drums">
+      <div class="card-content">
+        <h3>১৮০ লিটার ইন্ডাস্ট্রিয়াল ড্রাম</h3>
+        <p>এসএলইএস (SLES) এবং অ্যাসিড ড্রাম। বড় ফ্যাক্টরি ও ইন্ডাস্ট্রিয়াল সাপ্লাইয়ের জন্য শতভাগ খাঁটি কেমিক্যালের নিশ্চয়তা।</p>
+        <span class="price-tag">১৮০ লিটার ড্রাম প্যাকেজ</span>
+        <a href="https://wa.me/8801624208128?text=I%20want%20to%20order%20Industrial%20Drums" class="btn-whatsapp">WhatsApp এ অর্ডার করুন</a>
+      </div>
+    </div>
+
+    <!-- Cleaning Agents -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585751119129-d27cdb7ed20f?auto=format&fit=crop&w=600&q=80" alt="Cleaning chemicals">
+      <div class="card-content">
+        <h3>পরিষ্কারক কেমিক্যালস</h3>
+        <p>বাথরুম ক্লিনার এবং শক্তিশালী ভ্যাক্সল (Vexol) টাইলস ক্লিনার (৫ ও ১০ লিটার)। এক টানে জেদি দাগ দূর করার জন্য সেরা।</p>
+        <span class="price-tag">৫ ও ১০ লিটার প্যাক</span>
+        <a href="https://wa.me/8801624208128?text=I%20want%20to%20order%20Cleaning%20Agents" class="btn-whatsapp">WhatsApp এ অর্ডার করুন</a>
+      </div>
+    </div>
+
+    <!-- Raw Materials -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80" alt="Raw Materials">
+      <div class="card-content">
+        <h3>কাঁচামাল (Raw Materials)</h3>
+        <p>১ কেজি বা তার বেশি প্যাকিংয়ের ভালো মানের কাস্টিং সোডা। সাবান ও ডিটারজেন্ট তৈরির মৌলিক উপাদান।</p>
+        <span class="price-tag">১ কেজি ও বাল্ক</span>
+        <a href="https://wa.me/8801624208128?text=I%20want%20to%20order%20Raw%20Materials" class="btn-whatsapp">WhatsApp এ অর্ডার করুন</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>যোগাযোগ: 01624208128 | বিলাসী বাগিচা © २०२৬</p>
+</footer>
+
+</body>
+</html>
